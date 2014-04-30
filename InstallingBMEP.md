@@ -1,0 +1,16 @@
+# Introduction 
+To install bmep:
+
+1. Install the following IDL libraries:
+ * Astronomy library
+ * Mpfit library
+ * coyote library
+1. Navigate to your working IDL directory
+1. type `>git clone https://mynameismunka@code.google.com/p/bmep/`
+1. setup your enviornments ([SetupEnviornments])
+
+1. move your `*_Slitlist.txt` files into a folder named `00mask_info` that is in the same folder as your 2D data (`BMEP_MOSFIRE_DRP_2D`).  Masks should be named `[maskname]_SlitList.txt'` (with that capitalization).
+1. test the code by starting idl and running
+ * `.com bmep`
+ * `bmep_test`
+it should count from 0 to 10 without errors.
