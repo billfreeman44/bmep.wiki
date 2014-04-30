@@ -13,4 +13,5 @@ To install bmep:
 1. test the code by starting idl and running
  * `.com bmep`
  * `bmep_test`
+
 it should count from 0 to 10 without errors.
