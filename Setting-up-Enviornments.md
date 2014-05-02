@@ -21,3 +21,5 @@ In your .cshrc file add something like:
   * `BMEP_DROPBOX_PATH` - You probably don’t need this. I used it to link some things to reduce LRIS data.
 
 *Note:* These environment variables OVERRIDE the `path_to_output` keyword
+
+*Note:* There SHOULD be a trailing slash.
