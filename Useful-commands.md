@@ -1,4 +1,4 @@
-**Note: ** Things are case sensitive 
+**Note:** Things are case sensitive 
 
 While looking at an image:
 
