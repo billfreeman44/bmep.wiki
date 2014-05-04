@@ -5,3 +5,5 @@ The auto-width test
 The SNR image
 
 The SNR spectrum. 
+
+use "v" to see error bars when you extract.
