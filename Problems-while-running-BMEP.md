@@ -13,3 +13,7 @@ Well, you don't have to do a fit to extract an object.  You  can hit "n" and the
 ### I like the profile fit, but my error bars seem too small (or big).  Whats happening?
 
 I don't know.  This could be a slew of different things.  Check out the page on [Testing data] to run some checks on things.
+
+### I accidentally started the program and I want to bail without opening any images. How?
+
+Just put -1 instead of an actual number of an object or mask.
