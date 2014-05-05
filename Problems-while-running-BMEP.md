@@ -6,4 +6,10 @@ Is the horizontal line red or green?  If its red, you are still in extraction mo
 
 Is the horizontal line red or green?  If its green, you are still in profile mode, and you cannot fit profiles until you go into extraction mode by hitting the "b" key with the image active.  
 
+### I have this very bad profile, but "m" doesn't seem to fit at all!  It just keeps failing.
 
+Well, you don't have to do a fit to extract an object.  You  can hit "n" and the program will place an object where your mouse is with some default width to extract.
+
+### I like the profile fit, but my error bars seem too small (or big).  Whats happening?
+
+I don't know.  This could be a slew of different things.  Check out the page on [Testing data] to run some checks on things.
