@@ -4,7 +4,7 @@ Is the horizontal line red or green?  If its red, you are still in extraction mo
 
 **I'm hitting "m" but it isn't even fitting at all!**
 
-Is the horizontal line red or green?  If its green, you are still in profile mode, and you cannot fit profiles until you go into extraction mode by hitting the "b" key with the image active.  
+Is the horizontal line red or green?  If its green, you are still in profile mode, and you cannot fit profiles until you go into extraction mode by hitting the "b" key with the image as the active window.  
 
 **I have this very bad profile, but "m" doesn't seem to fit at all!  It just keeps failing.**
 
