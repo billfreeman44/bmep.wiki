@@ -8,7 +8,7 @@ and for MOSDEF:
     .com bmep
     bmep_mosdef
 
-This should bring up a list of masks (all of the folders in your `MOSFIRE_DRP_2D` path). Select the number of the mask you wish to reduce (or -1 to exit). Next, type in the filter that you want to reduce. Then, select the object or objects you want to reduce.
+This should bring up a list of masks (all of the folders in your `MOSFIRE_DRP_2D` path). Select the number of the mask you wish to reduce (or -1 to exit). Then, select the object or objects you want to reduce.  This will open all 2d fits files for this object (so, all the filters).
 
 This should bring up four images in one window. The bottom image is the science frame, the second from bottom is the variance image, the next one is the signal to noise image, and the final one is the signal to noise image cut so that below 2 is black and above that is white. This top image really helps pick out emission lines that are significant. Also this image is the absolute value, so the negatives should also show up if the line is sufficiently bright.  (mosdef does not have the middle two images)
 
