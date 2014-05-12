@@ -11,7 +11,7 @@ While in extraction mode
 
 * `m` - Fit a gaussian to the profile on the plot where the mouse is 
 * `e` - Extract profile
-* `s` - Set background area.
+* `s` - Set background region.
 * `S` - Save the spectrum/a
 * `h` - Help. Shows all commands
 * `?` - Help. Shows all commands. Arranged alphabetically
