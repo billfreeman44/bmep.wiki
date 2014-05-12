@@ -10,7 +10,7 @@ and for MOSDEF:
 
 This should bring up a list of masks (all of the folders in your `MOSFIRE_DRP_2D` path). Select the number of the mask you wish to reduce (or -1 to exit). Then, select the object or objects you want to reduce.  This will open all 2d fits files for this object (so, all the filters).
 
-This should bring up four images in one window. The bottom image is the science frame, the second from bottom is the variance image, the next one is the signal to noise image, and the final one is the signal to noise image cut so that below 2 is black and above that is white. This top image really helps pick out emission lines that are significant. Also this image is the absolute value, so the negatives should also show up if the line is sufficiently bright.  (mosdef does not have the middle two images)
+This should bring up four (two) images in one window. The bottom image is the science frame, the second from bottom is the variance image, the next one is the signal to noise image, and the final one is the signal to noise image cut so that below 2 is black and above that is white. This top image really helps pick out emission lines that are significant. Also this image is the absolute value, so the negatives should also show up if the line is sufficiently bright.  (the middle two images might be missing)
 
 So, now that you have an image displayed, take your mouse and click and drag then release the mouse across where you see signal. This should bring up a plot that shows these columns binned. You can continue to add columns to this plot by clicking and dragging elsewhere on the image of the spectrum. Once you have a satisfactory profile, hit "b".
 
