@@ -12,7 +12,7 @@ This should bring up a list of masks (all of the folders in your `MOSFIRE_DRP_2D
 
 This should bring up four* images in one window. The bottom image is the science frame, the second from bottom is the variance image, the next one is the signal to noise image, and the final one is the signal to noise image cut so that below 2 is black and above that is white. This top image really helps pick out emission lines that are significant. Also this image is the absolute value, so the negatives should also show up if the line is sufficiently bright.  (*the middle two images might be missing)
 
-If your `MOSFIRE_DRP_MASKS` path is setup correctly, there will be a one pixel wide line drawn across one row.  This marks the _expected_ position of the object in your slit.
+If your `BMEP_MOSFIRE_DRP_MASKS` path is setup correctly, there will be a one pixel wide line drawn across one row.  This marks the _expected_ position of the object in your slit.
 
 So, now that you have an image displayed, take your mouse and click and drag then release the mouse across where you see signal. This should bring up a plot that shows these columns binned. You can continue to add columns to this plot by clicking and dragging elsewhere on the image of the spectrum. Once you have a satisfactory profile, hit "b".
 
