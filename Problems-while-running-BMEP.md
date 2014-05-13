@@ -21,3 +21,7 @@ Just put -1 instead of an actual number of an object or mask.
 **I'm clicking on a mask, but nothing in the plot is changing**
 
 Try restarting IDL. Sometimes it just bugs out and becomes unresponsive.  There isn't anything in the code that is hanging, I think.  Its just IDL being IDL.
+
+**I zoomed in and can't zoom out. Help.**
+
+hit `x` twice in a row without moving the mouse.  Or move to the left after initially hitting `x`.
