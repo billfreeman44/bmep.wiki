@@ -16,7 +16,7 @@ I don't know.  This could be a slew of different things.  Check out the page on 
 
 **I accidentally started the program and I want to bail without opening any images. How?**
 
-Just put -1 instead of an actual number of an object or mask.
+Just put -1 instead of an actual number of an object or mask.  Or put a number larger than any option.  This works for things in general (such as the wavelength fitting)
 
 **I'm clicking on a mask, but nothing in the plot is changing**
 
@@ -25,3 +25,7 @@ Try restarting IDL. Sometimes it just bugs out and becomes unresponsive.  There 
 **I zoomed in and can't zoom out. Help.**
 
 hit `x` twice in a row without moving the mouse.  Or move to the left after initially hitting `x`.
+
+**I don't want to fit the profile to a gaussian**
+
+Hit `P` then when it asks "fit p to a gaussian? (set to:1) (type 1 or 0)" type in 0 and hit enter.
