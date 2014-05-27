@@ -4,7 +4,7 @@ Is the horizontal line red or green?  If its red, you are still in extraction mo
 
 **I'm hitting "m" but it isn't even fitting at all!**
 
-Is the horizontal line red or green?  If its green, you are still in profile mode, and you cannot fit profiles until you go into extraction mode by hitting the "b" key with the image as the active window.  
+Is the horizontal line red or green?  If its green, you are still in profile mode, and you cannot fit profiles until you go into extraction mode by hitting the "b" key with the image as the active window.  If that isn't the problem, what is the fit status? This is the same status as output from MPFIT, so you can tell what the problem is.  You might need to change the width considered for the fit by hitting `M`.
 
 **I have this very bad profile, but "m" doesn't seem to fit at all!  It just keeps failing.**
 
