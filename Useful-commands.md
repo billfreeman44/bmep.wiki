@@ -20,6 +20,6 @@ While in extraction mode
 * `w`/`W` - increase / decrease width.  This causes people to
 * `r` - select a range to calculate the SNR using error bars and the standard deviation of flux
 * `x` - zoom in/out in the plot
-* `X` - fit a gaussian to a section of flux for redshift guessing.
-* `Z` - ?
+* `X` - fit a Gaussian to a section of flux for redshift guessing.
+
 
