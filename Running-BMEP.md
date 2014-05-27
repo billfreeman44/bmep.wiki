@@ -18,4 +18,4 @@ So, now that you have an image displayed, take your mouse and click and drag the
 
 Once you hit "b", the program enters a loop that won't exit until you press "q" while the idl window is selected. This is supposed to be similar to the IRAF method of extracting spectra. Hit "m" while your mouse is hovering over the spectrum's profile to fit a gaussian to that data (initial guess for the center is where your mouse is). The results of the fit should print to the screen. If the fit was successful, three lines should be drawn, one at the center, and two at the two extremes that will be extracted. To extract this spectrum hit "e" and to save it hit "S". Note that all of these commands must be entered by typing into the IDL prompt, but they use mouse input, so both windows must be visible on your screen.
 
-There are many more commands you can issue. Type "?" or "h" to see a listing of the other commands and a short description of what each does. 
+There are [many more commands](https://github.com/mynameismunka/bmep/wiki/Useful-commands) you can issue. Type "?" or "h" to see a listing of the other commands and a short description of what each does. 
