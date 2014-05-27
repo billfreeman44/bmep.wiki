@@ -1,5 +1,7 @@
 **Note:** Things are case sensitive 
 
+**Note:** This is not a comprehensive list of commands.
+
 While looking at an image:
 
 * click and drag to sum columns in the X direction between mousedown and mouseup
