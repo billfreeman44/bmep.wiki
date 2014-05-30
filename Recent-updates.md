@@ -1,4 +1,4 @@
-2014/05/27 - Fixed some issues with the reextraction program for v0.1 to v0.2 for mosdef data.  Added more explicit messages when doing profile mode and extraction mode.  Fully implemented the subpixel extraction. removed extensions 7-10. made W and w adjust by 0.1 not 1.0 in width.  profile is now green.  added mosdef keyword to redshift analyzer program.
+2014/05/30 - Fixed some issues with the reextraction program for v0.1 to v0.2 for mosdef data.  Added more explicit messages when doing profile mode and extraction mode.  Fully implemented the subpixel extraction. removed extensions 7-10. made W and w adjust by 0.1 not 1.0 in width.  profile is now green.  added mosdef keyword to redshift analyzer program.
 
 
 2014/05/27 - added sub-pixel extraction algorithm to extensions 7-10. same as extensions 1-4 but they use the sub-pixel extraction algorithm. added a plot that shows exactly which columns are being left out in continuum mode.  Added new feature to enable adding a message with only one number by typing `k` and changed manually typing a comment to be `K`
