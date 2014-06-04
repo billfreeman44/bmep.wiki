@@ -10,6 +10,10 @@ Is the horizontal line red or green?  If its green, you are still in profile mod
 
 Well, you don't have to do a fit to extract an object.  You  can hit "n" and the program will place an object where your mouse is with some default width to extract.
 
+**I can't read these dang tiny plot letters**
+
+Try `!p.charsize=2.5` in IDL before running BMEP.
+
 **I like the profile fit, but my error bars seem too small (or big).  Whats happening?**
 
 I don't know.  This could be a slew of different things.  Check out the page on [Testing data] to run some checks on things.
