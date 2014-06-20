@@ -7,7 +7,7 @@ While looking at an image:
 * click and drag to sum columns in the X direction between mousedown and mouseup
 * `r` - reset the profile
 * `c` - continuum mode.  press this before clicking to get the profile of objects with continuum
-* `b` - go into "extraction mode"
+* `e` - go into "extraction mode"
 
 While in extraction mode
 
