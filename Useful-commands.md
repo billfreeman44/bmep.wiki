@@ -17,7 +17,7 @@ While in extraction mode
 * `S` - Save the spectrum/a
 * `h` - Help. Shows all commands
 * `?` - Help. Shows all commands. Arranged alphabetically
-* `w`/`W` - increase / decrease width.  This causes people to
+* `w`/`W` - increase / decrease width.  I think it changes by 0.1
 * `r` - select a range to calculate the SNR using error bars and the standard deviation of flux
 * `x` - zoom in/out in the plot
 * `X` - fit a Gaussian to a section of flux for redshift guessing.
