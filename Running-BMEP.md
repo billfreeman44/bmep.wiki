@@ -16,7 +16,9 @@ This should bring up two images in one window. The bottom image is the science f
 
 If your `BMEP_MOSFIRE_DRP_MASKS` path is setup correctly, there will be a one pixel wide line drawn across one row.  This marks the _expected_ position of the object in your slit.
 
-So, now that you have an image displayed, take your mouse and click and drag then release the mouse across where you see signal. This adds the columns where you clicked and where you released together.  This will also bring up a plot that shows these columns binned. You can continue to add columns to this plot by clicking and dragging elsewhere on the image of the spectrum. Once you have a satisfactory profile, hit "e". (to be clear, the *y*-axis of the image is the *x*-axis of the plot)
+So, now that you have an image displayed, take your mouse and click and drag then release the mouse across where you see signal. This adds the columns where you clicked and where you released together.  This will also bring up a plot that shows these columns binned. You can continue to add columns to this plot by clicking and dragging elsewhere on the image of the spectrum. Once you have a satisfactory profile, hit `e`. (to be clear, the *y*-axis of the image is the *x*-axis of the plot)
+
+If the object has some continuum, you can press `c` to switch to "continuum mode"  this throws out half of the columns with the highest noise.  "noise" as being defined as the sum of the variance of each column.  There is a visualization of the rejected columns on the plot when you use this mode.  The noise is plotted and the columns above the red line are not used to measure the profile.  The x-axis of this plot is just column number where 0 corresponds to the left most column clicked.
 
 **Extraction mode**
 
