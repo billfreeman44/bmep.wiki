@@ -5,7 +5,6 @@ In your .cshrc file add something like:
 
     setenv BMEP_MOSDEF_2D /Users/bill/mosfire/output/idl_output/2D/
     setenv BMEP_MOSDEF_1D /Users/bill/mosfire/output/idl_output/2D/1d_extracted/
-    setenv BMEP_MOSDEF_MASKS /Users/bill/mosfire/output/idl_output/2D/
     setenv BMEP_MOSFIRE_DRP_2D /Users/bill/mosfire/output/
     #setenv BMEP_MOSFIRE_DRP_1D /Users/bill/mosfire/output/
     setenv BMEP_MOSFIRE_DRP_MASKS /Users/bill/mosfire/output/
