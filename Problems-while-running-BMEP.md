@@ -33,3 +33,7 @@ hit `x` twice in a row without moving the mouse.  Or move to the left after init
 **I don't want to fit the profile to a gaussian**
 
 Hit `P` then when it asks "fit p to a gaussian? (set to:1) (type 1 or 0)" type in 0 and hit enter.
+
+**Does the blind extraction program overwrite the spectra extracted by hand?**
+
+No.  In fact, the "by hand" spectra must remain in the 1D output folder so that the blind program can find the serendip objects to extract.
