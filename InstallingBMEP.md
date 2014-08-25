@@ -5,9 +5,9 @@ To install bmep:
  * IDL 8.1 or higher
  * Git
 1. Install the following IDL libraries:
- * Astronomy library
- * Mpfit library
- * coyote library
+ * [Astronomy library](http://idlastro.gsfc.nasa.gov/)
+ * [Mpfit library](http://www.physics.wisc.edu/~craigm/idl/fitting.html)
+ * [Coyote library](http://www.idlcoyote.com/documents/programs.php)
 1. Navigate to your working IDL directory
 1. type `>git clone https://github.com/billfreeman44/bmep.git` 
  * This should make a folder called `bmep` within this directory.  This folder must be in your IDL path for the programs to work
