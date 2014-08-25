@@ -3,7 +3,7 @@ To install bmep:
 
 1. Needed software:
  * IDL 8.1 or higher
- * Git
+ * [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git)
 1. Install the following IDL libraries:
  * [Astronomy library](http://idlastro.gsfc.nasa.gov/)
  * [Mpfit library](http://www.physics.wisc.edu/~craigm/idl/fitting.html)
