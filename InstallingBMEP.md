@@ -1,7 +1,7 @@
 # Introduction 
 To install bmep:
 
-1. IDL 8.1 or higher
+1. Get IDL 8.1 or higher
 1. Install the following IDL libraries:
  * Astronomy library
  * Mpfit library
