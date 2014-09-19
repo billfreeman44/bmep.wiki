@@ -1,3 +1,5 @@
+I'm not really editing this page anymore, though the commit comments should be accurate.
+
 2014/05/30 - Fixed some issues with the reextraction program for v0.1 to v0.2 for mosdef data.  Added more explicit messages when doing profile mode and extraction mode.  Fully implemented the subpixel extraction. removed extensions 7-10. made W and w adjust by 0.1 not 1.0 in width.  profile is now green.  added mosdef keyword to redshift analyzer program.
 
 
