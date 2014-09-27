@@ -14,6 +14,15 @@ You need to run `.com bmep` before running `BMEP_test`
 
 # 3
 
+    No protocol specified
+    % PLOT: Unable to connect to X Windows display: :0.0
+    % PLOT: Unable to open X Windows display.
+            Is your DISPLAY environment variable set correctly?
+    % Execution halted at: BMEP_TEST        5776 /Users/mosdef/Software/idl/bmep/bmep.pro
+    %                      $MAIN$          
+
+If you're connecting to a computer remotely, you need X11 forwarding.  Use the `-x` option, I believe.
+
 # 4
 
 # 5
