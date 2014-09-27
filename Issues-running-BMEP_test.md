@@ -2,6 +2,10 @@ If you're having issues with BMEP_test, here may be some solutions based on whic
 
 # 0
 
+`IDL> bmep_test
+% Attempt to call undefined procedure/function: 'BMEP_TEST'.
+% Execution halted at: $MAIN$  `
+
 # 1
 
 # 2
