@@ -50,3 +50,7 @@ You don't have the coyote library properly installed.
 # 9
 
 # 10
+
+
+***
+If you error isn't listed above, then shoot me an email. billfreeman44 [at] yahoo.com
