@@ -9,6 +9,10 @@ If you're having issues with BMEP_test, here may be some solutions based on whic
 You need to run `.com bmep` before running `BMEP_test`
 
 # 1
+    % BMEP_TEST: idl ver must be 8.1 or greater
+    % Execution halted at: BMEP_TEST        5577 /Users/bill/IDLprograms/bmep/bmep.pro
+
+you need idl v8.1 or higher to run BMEP.  Time to upgrade!
 
 # 2
 
