@@ -16,7 +16,11 @@ you need idl v8.1 or higher to run BMEP.  Time to upgrade!
 
 # 2
 
+If you get some kind of function not found error here, you need to make sure your IDL paths point to all files in the BMEP folder.
+
 # 3
+
+You need to install the astrolib library.
 
 # 4
 
@@ -30,3 +34,19 @@ you need idl v8.1 or higher to run BMEP.  Time to upgrade!
 If you're connecting to a computer remotely, you need X11 forwarding.  Use the `-x` option, I believe.
 
 # 5
+
+Something is wrong with X11 forwarding or you don't have idl 8+
+
+# 6
+
+If the paths are blank, that means IDL can't find your env's.  Try running idl from a terminal instead of IDLDE.
+
+# 7
+
+You don't have the coyote library properly installed.
+
+# 8
+
+# 9
+
+# 10
