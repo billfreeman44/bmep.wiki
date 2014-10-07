@@ -18,6 +18,8 @@ you need idl v8.1 or higher to run BMEP.  Time to upgrade!
 
 # 3
 
+# 4
+
     No protocol specified
     % PLOT: Unable to connect to X Windows display: :0.0
     % PLOT: Unable to open X Windows display.
@@ -26,7 +28,5 @@ you need idl v8.1 or higher to run BMEP.  Time to upgrade!
     %                      $MAIN$          
 
 If you're connecting to a computer remotely, you need X11 forwarding.  Use the `-x` option, I believe.
-
-# 4
 
 # 5
