@@ -16,5 +16,5 @@ To install bmep:
 1. test the code by starting idl and running
  * `.com bmep`
  * `bmep_test`
-it should count from 0 to 10 without errors.
+it should count from 0 to 10 without errors. [Click here](https://github.com/billfreeman44/bmep/wiki/Issues-running-BMEP_test) if you have issues while running `bmep_test`
 1. To update the code, cd into the bmep directory and type `git pull`
