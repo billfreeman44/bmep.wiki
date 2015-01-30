@@ -37,3 +37,7 @@ Hit `P` then when it asks "fit p to a gaussian? (set to:1) (type 1 or 0)" type i
 **Does the blind extraction program overwrite the spectra extracted by hand?**
 
 No.  In fact, the "by hand" spectra must remain in the 1D output folder so that the blind program can find the serendip objects to extract.
+
+** The line seems to be there for some slits, but not others. **
+
+Is your monitor width smaller than the width of the images?  If so, I've known about this issue where sometimes the line doesn't show up.  This is because IDL uses nearest-neighbor interpolation when images are shrunk.  They are shrunk to fit the resolution of your monitor, usually.  One workaround is that the expected object position should appear as a vertical green line in the profile, so if you click and drag across any spot on your image, the profile will appear and the expected location will be marked.  Then you can reset the profile (by pressing "r" while the image is the active window) and try and figure it out from there.
