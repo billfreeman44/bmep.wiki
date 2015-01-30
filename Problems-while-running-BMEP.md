@@ -41,3 +41,7 @@ No.  In fact, the "by hand" spectra must remain in the 1D output folder so that 
 **The line seems to be there for some slits, but not others.**
 
 Is your monitor width smaller than the width of the images?  If so, I've known about this issue where sometimes the line doesn't show up.  This is because IDL uses nearest-neighbor interpolation when images are shrunk.  They are shrunk to fit the resolution of your monitor, usually.  One workaround is that the expected object position should appear as a vertical green line in the profile, so if you click and drag across any spot on your image, the profile will appear and the expected location will be marked.  Then you can reset the profile (by pressing "r" while the image is the active window) and try and figure it out from there.
+
+**I can't see anything in my images.  I think the scaling is off somehow**
+
+There are two keywords in bmep, `botpercent` (default 10) and `toppercent` (default 90).  Adjust these to get a slightly different view of your image.  Basically all of the values in an image are sorted and the image is scaled linearly between two values.  These two values are the minimum and maximum values in the image if you exclude the top `100-toppercent` values and the bottom `botpercent` values.
