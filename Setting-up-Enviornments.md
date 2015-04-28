@@ -3,7 +3,7 @@
 In your .cshrc file add something like (please use trailing slashes):
 
 
-    setenv BMEP_MOSDEF_2D /Users/yourname/mosfried/output/2D/
+    setenv BMEP_MOSDEF_2D /Users/yourname/MOSDEF/output/2D/
     setenv BMEP_MOSDEF_1D /Users/yourname/BMEP/output/1D/
     setenv BMEP_MOSFIRE_DRP_2D /Users/yourname/mosfire/output/2D/
     setenv BMEP_MOSFIRE_DRP_1D /Users/yourname/mosfire/output/1D/
