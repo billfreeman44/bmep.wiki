@@ -8,6 +8,13 @@ If you're having issues with BMEP_test, here may be some solutions based on whic
 
 You need to run `.com bmep` before running `BMEP_test`
 
+If you get compliation errors, make sure mpfit is installed and in your path.
+
+    IDL> x=mpfit()
+    % MPFIT: USAGE: PARMS = MPFIT('MYFUNCT', START_PARAMS, ... )
+
+This should be your result... Not a compilation error or not found error.
+
 # 1
     % BMEP_TEST: idl ver must be 8.1 or greater
     % Execution halted at: BMEP_TEST        5577 /Users/bill/IDLprograms/bmep/bmep.pro
