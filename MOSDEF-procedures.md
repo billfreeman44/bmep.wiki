@@ -2,6 +2,8 @@
 
 1. Update BMEP by opening a terminal and running "git pull" in the folder where BMEP is [installed](https://github.com/billfreeman44/bmep/wiki/InstallingBMEP)
 
+1. Since we're doing new masks, I would recommend moving current files in your 2d/1d mosdef folders into some kind of backup folder or just deleting them entirely.
+
 2. Download the masks you are supposed to reduce and put them in the mosdef 2d folder (from the [enviornments](https://github.com/billfreeman44/bmep/wiki/Setting-up-Enviornments))
 
 3. extract all of the stars for all of the masks
