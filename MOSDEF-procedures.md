@@ -14,4 +14,4 @@
 
 6. To blindly extract spectra where you couldn't see any emission or continuum run bmep_mosdef_blind  (**Note:** the bmep_mosdef_blind command should always be run last.  This is because if you run it before you're done extracting, the blind program will happily extract any spectra that you haven't gotten to yet.  This is also why I recommend only downloading the masks that you are going to do.  If the other masks are in your folder the blind program will extract them anyway)
 
-7. Run bmep_mosdef_getinfo again and check the output (yes, again).
+7. Run bmep_mosdef_getinfo again and check the output (yes, again).  If you change anything I would recommend re-running the redshift analyze program and blind extract program again.
