@@ -1,12 +1,12 @@
 
 
-1. Update BMEP by opening a terminal and running "git pull" in the folder where BMEP is installed
+1. Update BMEP by opening a terminal and running "git pull" in the folder where BMEP is [installed](https://github.com/billfreeman44/bmep/wiki/InstallingBMEP)
 
-2. Download the masks you are supposed to reduce and put them in the mosdef 2d folder (from the enviornments)
+2. Download the masks you are supposed to reduce and put them in the mosdef 2d folder (from the [enviornments](https://github.com/billfreeman44/bmep/wiki/Setting-up-Enviornments))
 
 3. extract all of the stars for all of the masks
 
-4. run bmep_mosdef_getinfo (in IDL) and check the output If there are any issues fix them and then re-run bmep_mosdef_getinfo.  (REMEMBER: the getinfo script is just a sanity check to make sure there are no issues like accidentally extracting a serendip object as the primary.  Just because a spectra has "BAD" by it, doesn't mean it is wrong. Just go back and make sure everything is OK with that spectrum. If everything is fine, then you can safely ignore the "BAD" message.  Also, the issue may be with the spectrum one line above where BAD is written so check that spectrum too)
+4. run bmep_mosdef_getinfo (in IDL) and check the [output](https://github.com/billfreeman44/bmep/wiki/output-files).  If there are any issues fix them and then re-run bmep_mosdef_getinfo.  (REMEMBER: the getinfo script is just a sanity check to make sure there are no issues like accidentally extracting a serendip object as the primary.  Just because a spectra has "BAD" by it, doesn't mean it is wrong. Just go back and make sure everything is OK with that spectrum. If everything is fine, then you can safely ignore the "BAD" message.  Also, the issue may be with the spectrum one line above where BAD is written so check that spectrum too.)
 
 5. Once all the spectra look fine run the IDL command > bmep_redshift_analyze,/mosdef
 
