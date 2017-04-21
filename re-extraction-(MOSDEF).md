@@ -48,5 +48,22 @@ Pictures:
 
 ![Line Flux comparison](http://i.imgur.com/gPktBEl.png)
 
+red = new data
+black = old data
+
+![Line Flux comparison with error bars](http://i.imgur.com/EfM1pQs.png)
+
+red = new data
+black = old data
+These are offset slightly in wavelength so you can see the error bars.
 
 
+![Profile comparison 1](http://i.imgur.com/AlVLiAv.png)
+
+Black = old profile
+Red = new profile
+Black vertical line = old center
+Red vertical line = **Expected** new center 
+Green = region fit with a gaussian
+Purple = new gaussian fit
+Purple vertical line = new center 
