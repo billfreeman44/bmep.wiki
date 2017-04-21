@@ -32,7 +32,7 @@ To do this you need to:
 1. Make new 1D and 2D folders
 1. Change your paths to link to the new folder
 1. Put the new 2D data in the 2D folder
-1. Put the old 1D data in the 1D folder
+1. Put the old 1D data in the 1D folder (the data before slitloss correction)
 1. Change the old 00_starinfo.txt to 00_starinfo_old.txt and put it in the 1D folder
 1. Extract each star normally using BMEP_mosdef
 1. Compile bmep_mosdef_rereduce_v05 in IDL
