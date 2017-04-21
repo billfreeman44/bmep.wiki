@@ -42,3 +42,11 @@ To do this you need to:
 1. Run the blind extraction
 1. Run the getinfo command
 1. All done
+
+
+Pictures: 
+
+![Line Flux comparison](http://i.imgur.com/gPktBEl.png)
+
+
+
