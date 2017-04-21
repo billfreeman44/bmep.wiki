@@ -43,7 +43,7 @@ To do this you need to:
 1. Extract each star normally using BMEP_mosdef
 1. Compile bmep_mosdef_rereduce_v05 in IDL (The new data are put in a folder called 000_rereduced within the 1D folder)
 1. run bmep_mosdef_rereduce_v05,twodfolder="two/d/data/path/",onedfolder="two/d/data/path/",tblpath="path/to/0d/catalog/mosdef_0d_latest.fits"  (you must include all keywords and the trailing slash on the paths and the full path to 0d)
-1. **Change your 1D folder path to point to the "000_rereduced" folder **
+1. **Change your 1D folder path to point to the "000_rereduced" folder**
 1. Reduce by hand the slits in 00_undone_slits.txt
 1. Run the blind extraction
 1. Run the getinfo command
