@@ -1,4 +1,4 @@
-##  How it works
+###  How it works
 
 When using BMEP, users click on areas of the 2D spectrum with high signal (emission lines) and add those wavelengths together.  The user then fits a Gaussian with a center-guess wherever they think the object is.  The re-reduction code works in the same way.  The wavelengths where the user added together originally are added together again using the new 2D spectrum.  A Gaussian is fit where the user previously guessed.  The new guess is slightly shifted to account for the difference in position from the old 2D data to the new 2D data (this is done by subtracting the position of the star in the old 2D data from the position of the star in the new 2D data).  After this process, we have a weighting profile, a center, and a width, which is all that is needed to optimally extract the spectrum.
 
@@ -6,7 +6,7 @@ This process can fail for a few reasons.  The Gaussian fit to the profile could 
 
 For the 2755 files 106 failed which is a 96.2% success rate!
 
-# Output files
+### Output files
 
 There are some output files that help understand things.
 
@@ -31,6 +31,8 @@ I also made three plots for all objects:
 * 0-compare_widths_ypos_all_prionly.ps - The same as 0-compare_widths_ypos_all.ps but for primary objects only.  The new objects seem to bunch up around 0, +1, and -1.  I think this might be because of some rounding that may have happened somewhere at some point. 
 
 * 0-compare_widths_ypos_all2.ps - The 4th plot in the above plots but for each mask individually.
+
+### How to run the code
 
 To do this you need to:
 1. Make new 1D and 2D folders
