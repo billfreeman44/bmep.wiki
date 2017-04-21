@@ -83,3 +83,4 @@ Purple = new gaussian fit
 
 Purple vertical line = new center 
 
+![second profile comparison](http://i.imgur.com/eOGQG50.png)
