@@ -10,27 +10,27 @@ For the 2755 files 106 failed which is a 96.2% success rate!
 
 There are some output files that help understand things.
 
-* 00_extract_profile_region_info.txt - Has the original and new pixels added together to create the profile.  Also has if continuum mode was on or off.  This also has a comparison of the old and new widths/centers.
+* **00_extract_profile_region_info.txt** - Has the original and new pixels added together to create the profile.  Also has if continuum mode was on or off.  This also has a comparison of the old and new widths/centers.
 
-* 00_undone_info.txt - lists 1D spectra that were not done and a reason why
+* **00_undone_info.txt** - lists 1D spectra that were not done and a reason why
 
-* 00_undone_slits.txt - lists the mask and slitname of each 1D object that was skipped or failed.
+* **00_undone_slits.txt** - lists the mask and slitname of each 1D object that was skipped or failed.
 
-* 00_width_ypos_diff_info.txt - Only has the comparison of the old and new widths/centers.  The order is old val, new val, (old - new).  This is duplicate information because it is also in the 00_extract_profile_region_info.txt but this file doesn't have all the pixels used for the profiles.
+* **00_width_ypos_diff_info.txt** - Only has the comparison of the old and new widths/centers.  The order is old val, new val, (old - new).  This is duplicate information because it is also in the 00_extract_profile_region_info.txt but this file doesn't have all the pixels used for the profiles.
 
 There are some output plots for each mask:
 
-* 0_profile_compare_[MASKNAME].ps - For each 1D spectrum, this shows the old 1D profile (black), the new 1D profile (red), new range fit with a gaussian (green), new gaussian fit (purple), old center (vertical black line), new center guess (vertical red line), and new fitted center (vertical purple line).  If the fit was successful and the object was extracted then the text "EXTRACTED" is in the upper left hand corner.  These plots are a really good check to make sure the profile fitting is working or not.  I don't think inspecting all of these is important, but if some extraction looks funny, we could check these plots to see if the profile was not fit properly or something.
+* **0_profile_compare_[MASKNAME].ps** - For each 1D spectrum, this shows the old 1D profile (black), the new 1D profile (red), new range fit with a gaussian (green), new gaussian fit (purple), old center (vertical black line), new center guess (vertical red line), and new fitted center (vertical purple line).  If the fit was successful and the object was extracted then the text "EXTRACTED" is in the upper left hand corner.  These plots are a really good check to make sure the profile fitting is working or not.  I don't think inspecting all of these is important, but if some extraction looks funny, we could check these plots to see if the profile was not fit properly or something.
 
-* 0_Extracted_line_comparison_[MASKNAME].ps - This is a new document that I made.  For every extracted spectum, OIII and Halpha are plotted.  The old data are in black and the new data are in red.  This is a good way to quickly check that the extracted fluxes are at least similar.  Each line is plotted twice, once without error bars, and once with error bars.  The plot with error bars shifts the new data (red) slightly in the wavelength direction so that the data aren't right on top of each other.
+* **0_Extracted_line_comparison_[MASKNAME].ps** - This is a new document that I made.  For every extracted spectum, OIII and Halpha are plotted.  The old data are in black and the new data are in red.  This is a good way to quickly check that the extracted fluxes are at least similar.  Each line is plotted twice, once without error bars, and once with error bars.  The plot with error bars shifts the new data (red) slightly in the wavelength direction so that the data aren't right on top of each other.
 
 I also made three plots for all objects:
 
-* 0-compare_widths_ypos_all.ps - I made several plots that compare the old widths to new widths and the old y-positions to the new y-positions.  The most useful of these plots are probably the 2nd and 4th.  The wide x-axis in the 4th plot is because of serendips.  The expected position for every object going through BMEP normally is simply the primary object position.  Therefore, serendips could have very big values for (yexpect - ypos).  The 5th plot is a histogram of yexpect-ypos new (y-axis of 4th plot)
+* **0-compare_widths_ypos_all.ps** - I made several plots that compare the old widths to new widths and the old y-positions to the new y-positions.  The most useful of these plots are probably the 2nd and 4th.  The wide x-axis in the 4th plot is because of serendips.  The expected position for every object going through BMEP normally is simply the primary object position.  Therefore, serendips could have very big values for (yexpect - ypos).  The 5th plot is a histogram of yexpect-ypos new (y-axis of 4th plot)
 
-* 0-compare_widths_ypos_all_prionly.ps - The same as 0-compare_widths_ypos_all.ps but for primary objects only.  The new objects seem to bunch up around 0, +1, and -1.  I think this might be because of some rounding that may have happened somewhere at some point. 
+* **0-compare_widths_ypos_all_prionly.ps** - The same as 0-compare_widths_ypos_all.ps but for primary objects only.  The new objects seem to bunch up around 0, +1, and -1.  I think this might be because of some rounding that may have happened somewhere at some point. 
 
-* 0-compare_widths_ypos_all2.ps - The 4th plot in the above plots but for each mask individually.
+* **0-compare_widths_ypos_all2.ps** - The 4th plot in the above plots but for each mask individually.
 
 ### How to run the code
 
