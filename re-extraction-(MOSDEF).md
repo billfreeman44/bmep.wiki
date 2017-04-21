@@ -1,8 +1,12 @@
+# How it works
+
 When using BMEP, users click on areas of the 2D spectrum with high signal (emission lines) and add those wavelengths together.  The user then fits a Gaussian with a center-guess wherever they think the object is.  The re-reduction code works in the same way.  The wavelengths where the user added together originally are added together again using the new 2D spectrum.  A Gaussian is fit where the user previously guessed.  The new guess is slightly shifted to account for the difference in position from the old 2D data to the new 2D data (this is done by subtracting the position of the star in the old 2D data from the position of the star in the new 2D data).  After this process, we have a weighting profile, a center, and a width, which is all that is needed to optimally extract the spectrum.
 
 This process can fail for a few reasons.  The Gaussian fit to the profile could fail (a successful fit has a status of 1 or 3 from MPFIT).  The new object position could be too different from the expected position (more than 3 pixels off).  The new object width could be too different from the old width (more than 1 pixel difference).  Finally, any object that had the center placed by hand rather than fit is also not re-reduced.
 
 For the 2755 files 106 failed which is a 96.2% success rate!
+
+# Output files
 
 There are some output files that help understand things.
 
@@ -35,7 +39,7 @@ To do this you need to:
 1. Put the old 1D data in the 1D folder (the data before slitloss correction)
 1. Change the old 00_starinfo.txt to 00_starinfo_old.txt and put it in the 1D folder
 1. Extract each star normally using BMEP_mosdef
-1. Compile bmep_mosdef_rereduce_v05 in IDL
+1. Compile bmep_mosdef_rereduce_v05 in IDL (The new data are put in a folder called 000_rereduced within the 1D folder)
 1. run bmep_mosdef_rereduce_v05,twodfolder="two/d/data/path/",onedfolder="two/d/data/path/",tblpath="path/to/0d/catalog/mosdef_0d_latest.fits"  (you must include all keywords and the trailing slash on the paths and the full path to 0d)
 1. **Change your 1D folder path to point to the "000_rereduced" folder **
 1. Reduce by hand the slits in 00_undone_slits.txt
